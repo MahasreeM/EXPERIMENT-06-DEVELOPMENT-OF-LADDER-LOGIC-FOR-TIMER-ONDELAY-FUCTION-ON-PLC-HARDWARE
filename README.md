@@ -52,11 +52,17 @@ S.No	Input (X0)	Time Delay (sec)	Output (Y0)
 
 
 ###  HARDWARE SETUP 
+<img width="1884" height="2327" alt="WhatsApp Image 2026-11-30 at 10 45 34 AM" src="https://github.com/user-attachments/assets/0fe1b6c0-3383-46d7-b6ab-0234c6299173" />
 
+<img width="4080" height="1884" alt="WhatsApp Image 2026-11-30 at 10 45 34 AM (1)" src="https://github.com/user-attachments/assets/056bcc5d-9a17-48e4-a701-eee2c6230f7e" />
 
 
 
 ### LADDER LOGIC
+<img width="1138" height="647" alt="image" src="https://github.com/user-attachments/assets/b957e810-3ede-46f1-af07-0fbdf28368b7" />
+
+<img width="1135" height="640" alt="image" src="https://github.com/user-attachments/assets/faa54979-5ccd-4c2a-8621-319fe5d1ffe8" />
+
 ### Conclusion:
 The ON-Delay timer function was successfully implemented using Delta SV2 PLC. The output activated after a 0.5-second delay once the input was turned ON.
 
